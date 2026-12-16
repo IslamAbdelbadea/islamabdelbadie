@@ -74,7 +74,7 @@
       <div class="obj drag receipt-wrap" style="--l:72;--t:25;--w:23;--tilt:3">
         <div class="receipt">
           <h3>RECEIPT</h3>
-          <div class="r-row"><span data-i18n="stat.projects">Projects built</span><i class="dots"></i><b>1</b></div>
+          <div class="r-row"><span data-i18n="stat.projects">Projects built</span><i class="dots"></i><b>2</b></div>
           <div class="r-row"><span data-i18n="stat.certs">Certificates</span><i class="dots"></i><b>4</b></div>
           <div class="r-row"><span data-i18n="stat.track">DEPI track</span><i class="dots"></i><b>9 mo</b></div>
           <p class="r-foot">Flutter · Python · Security</p>
@@ -90,9 +90,9 @@
 
     <section class="zone" id="projects" style="--zh:52">
       <h2 class="zone-title" style="--l:2"><span data-i18n="sec.projects">Things I built</span><small class="hint" data-i18n="sec.projects.hint">Click a polaroid to flip it.</small></h2>
-      <div class="polaroids one-up">
+      <div class="polaroids two-up">
 
-        <div class="obj drag pol" tabindex="0" role="button" aria-pressed="false" style="--l:36.5;--t:9;--w:27;--tilt:-2.5">
+        <div class="obj drag pol" tabindex="0" role="button" aria-pressed="false" style="--l:19;--t:9;--w:27;--tilt:-2.5">
           <div class="pol-inner">
             <div class="pol-face pol-front">
               <span class="pol-photo"><img src="photos/streamix.jpg" alt="Streamix movie app screens" width="1000" height="563" loading="lazy"></span>
@@ -109,6 +109,24 @@
           </div>
         </div>
 
+
+
+        <div class="obj drag pol" tabindex="0" role="button" aria-pressed="false" style="--l:54;--t:9;--w:27;--tilt:-2">
+          <div class="pol-inner">
+            <div class="pol-face pol-front">
+              <span class="pol-photo"><img src="photos/movie-recommender.jpg" alt="Movie Recommender app screenshot" width="1000" height="1000" loading="lazy"></span>
+              <span class="pol-cap">Movie Recommender</span>
+              <span class="pol-flip">flip</span>
+            </div>
+            <div class="pol-face pol-back">
+              <span class="pol-kind" data-i18n="p2.kind">Python project</span>
+              <h3>Movie Recommender</h3>
+              <p class="pol-desc" data-i18n="p2.desc">Content-based movie recommender on the TMDB 5000 dataset: tags built from genres, keywords, top cast and director, stemmed with NLTK, then ranked by cosine similarity over a scikit-learn CountVectorizer matrix, with a small Streamlit front end.</p>
+              <ul class="pol-tags"><li>Python</li><li>scikit-learn</li><li>NLTK</li><li>Streamlit</li></ul>
+              <div class="pol-links"><a href="https://github.com/IslamAbdelbadea/Movie-Recommender-System" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+          </div>
+        </div>
 
       </div>
     </section>
